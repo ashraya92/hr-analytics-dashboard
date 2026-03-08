@@ -1,0 +1,11 @@
+HR Analytics Insights
+
+Total Employees: 1470
+Attrition Count: 237
+Attrition Rate: 16.12%
+
+Key Findings:
+- Sales department shows highest employee attrition.
+- Employees under 30 show higher turnover rates.
+- Employees with lower tenure tend to leave more often.
+- Salary and tenure show relationship with attrition patterns.
